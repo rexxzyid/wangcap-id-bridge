@@ -1,7 +1,7 @@
 {
     "name": "@rexxhayanasidev/wangcap-id-bridge",
-    "version": "1.0.0",
-    "description": "A high-performance utilities for WhatsApp, powered by Rust and WebAssembly.",
+    "version": "2.0.0",
+    "description": "Rust and WebAssembly core for WhatsApp (binary protocol, Noise, Signal, app-state, message secrets, media), used by elaina-baileys.",
     "author": "RexxHayanasi",
     "license": "MIT",
     "repository": {
@@ -12,7 +12,8 @@
     "files": [
         "dist/index.js",
         "dist/index.d.ts",
-        "pkg/wangcap_id_bridge.d.ts"
+        "pkg/wangcap_id_bridge.d.ts",
+        "NOTICE.md"
     ],
     "exports": {
         ".": {

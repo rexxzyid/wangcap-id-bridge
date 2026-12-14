@@ -3,7 +3,7 @@ import { generateProfilePicture, extractImageThumb } from "../dist/index.js";
 import {
   generateProfilePicture as generateProfilePictureOld,
   extractImageThumb as extractImageThumbOld,
-} from "@rexxhayanasi/elaina-baileys";
+} from "baileys";
 import fs from "node:fs";
 
 const fileBuffer = fs.readFileSync("./assets/image.png");
@@ -17,7 +17,7 @@ boxplot(() => {
     });
 
     // Async - uses sharp internally
-    bench("Profile Picture libsignal-node", async () => {
+    bench("Profile Picture Baileys", async () => {
       const profilePicture = await generateProfilePictureOld(fileBuffer, {
         width: 96,
         height: 96,
@@ -34,7 +34,7 @@ boxplot(() => {
     });
 
     // Async - uses sharp internally
-    bench("Extract thumbnail libsignal-node", async () => {
+    bench("Extract thumbnail Baileys", async () => {
       const thumbnail = await extractImageThumbOld(fileBuffer, 96);
       do_not_optimize(thumbnail);
     });

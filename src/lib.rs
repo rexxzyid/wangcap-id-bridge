@@ -2,6 +2,7 @@ pub mod appstate;
 #[cfg(feature = "audio")]
 pub mod audio;
 pub mod binary;
+mod counter_lease;
 pub mod crypto;
 pub mod curve;
 pub mod group_cipher;
@@ -9,13 +10,16 @@ pub mod group_types;
 #[cfg(feature = "image")]
 pub mod image_utils;
 pub mod key_helper;
+pub mod legacy_session;
 pub mod logger;
+pub mod message_secret;
+mod node_crypto;
 pub mod noise_session;
 pub mod protocol_address;
 pub mod sender_key_name;
-pub mod session_builder;
-pub mod session_cipher;
 pub mod session_record;
+pub mod snapshot_api;
+pub mod snapshot_store;
 #[cfg(feature = "sticker")]
 pub mod sticker_metadata;
 pub mod storage_adapter;
@@ -23,7 +27,7 @@ pub mod storage_adapter;
 // Re-export WhatsApp protocol constants for JS usage
 use js_sys::Uint8Array;
 use serde::Serialize;
-use tsify_next::Tsify;
+use tsify::Tsify;
 use wasm_bindgen::prelude::*;
 
 /// Returns the WhatsApp connection header (WA_CONN_HEADER).

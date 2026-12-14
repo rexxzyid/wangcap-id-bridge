@@ -8,7 +8,7 @@ import {
   generateIndexMac,
 } from "../dist/index.js";
 
-import { hkdf, hmacSign, LT_HASH_ANTI_TAMPERING } from "@rexxhayanasi/elaina-baileys";
+import { hkdf, hmacSign, LT_HASH_ANTI_TAMPERING } from "baileys";
 
 async function baileysExpandKeys(keydata: Uint8Array) {
   const expanded = await hkdf(keydata, 160, { info: "WhatsApp Mutation Keys" });
@@ -281,7 +281,7 @@ boxplot(() => {
       );
       const newHash = await LT_HASH_ANTI_TAMPERING.subtractThenAdd(
         baseHash.buffer as ArrayBuffer,
-        [contentMac.buffer as ArrayBuffer],
+        [new Uint8Array(contentMac).buffer],
         []
       );
       const snapMac = baileysGenerateSnapshotMac(

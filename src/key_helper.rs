@@ -1,8 +1,8 @@
 use js_sys::{TypeError, Uint8Array};
 use rand::{Rng, rngs::StdRng};
 use serde::Serialize;
-use tsify_next::Tsify;
-use wacore_libsignal::core::curve::{KeyPair as CoreKeyPair, PrivateKey as CorePrivateKey};
+use tsify::Tsify;
+use wacore_libsignal::core::{KeyPair as CoreKeyPair, PrivateKey as CorePrivateKey};
 use wasm_bindgen::prelude::*;
 
 pub use crate::curve::KeyPair;
