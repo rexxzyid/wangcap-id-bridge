@@ -1,6 +1,6 @@
 {
     "name": "@rexxhayanasidev/wangcap-id-bridge",
-    "version": "2.0.0",
+    "version": "1.0.1",
     "description": "Rust and WebAssembly core for WhatsApp (binary protocol, Noise, Signal, app-state, message secrets, media), used by elaina-baileys.",
     "author": "RexxHayanasi",
     "license": "MIT",
@@ -41,7 +41,7 @@
         "mitata": "^1.0.34",
         "sharp": "^0.34.5",
         "typescript": "^5.9.3",
-        "@rexxhayanasi/elaina-baileys": "^1.4.7"
+        "@rexxhayanasidev/elaina-baileys": "^1.5.0"
     },
     "private": false
 }
