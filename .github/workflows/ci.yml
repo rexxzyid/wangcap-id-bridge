@@ -90,9 +90,11 @@ jobs:
           bun run bench:node
 
       - name: Upload build artifacts
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: wangcap-dist
+          if-no-files-found: ignore
           path: |
             dist
             pkg

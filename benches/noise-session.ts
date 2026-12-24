@@ -2,7 +2,7 @@ import { NoiseSession, encodeNode, type BinaryNode } from "../dist/index.js";
 import { run, bench, do_not_optimize, boxplot, summary } from "mitata";
 import { randomBytes } from "crypto";
 import { aesEncryptGCM, sha256, hkdf } from "baileys/lib/Utils/crypto.js";
-import { encodeBinaryNode } from "baileys";
+import { encodeBinaryNode } from "@rexxhayanasidev/elaina-baileys";
 
 // Test data
 const testPublicKey = randomBytes(32);
