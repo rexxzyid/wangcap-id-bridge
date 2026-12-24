@@ -1,3 +1,5 @@
+#![allow(clippy::arc_with_non_send_sync)]
+
 pub mod appstate;
 #[cfg(feature = "audio")]
 pub mod audio;
@@ -23,6 +25,10 @@ pub mod snapshot_store;
 #[cfg(feature = "sticker")]
 pub mod sticker_metadata;
 pub mod storage_adapter;
+mod voip_bridge;
+
+#[cfg(target_arch = "wasm32")]
+pub use voip_bridge::{VoipCall, VoipEngine};
 
 // Re-export WhatsApp protocol constants for JS usage
 use js_sys::Uint8Array;

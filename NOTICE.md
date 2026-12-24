@@ -9,6 +9,11 @@
 2. Version 2.0.0 upgrades the Rust sources to the core published by
    [`baileys-core`](https://github.com/WhiskeySockets/Baileys/tree/master/packages/core) 0.6.1
    (WhiskeySockets/Baileys), which vendors `wacore`.
+3. `vendor/whatsapp-rust` vendors `whatsapp-rust` 0.9.0 from
+   [`whatsapp-rust`](https://github.com/oxidezap/whatsapp-rust) for local Cargo path dependencies.
+4. The VoIP bindings under `src/voip_bridge` are adapted from
+   [`baileys-voip`](https://github.com/WhiskeySockets/Baileys/tree/master/packages/voip) 0.1.3
+   (WhiskeySockets/Baileys).
 
 License: MIT. Copyright notices retained in [LICENSE](LICENSE).
 

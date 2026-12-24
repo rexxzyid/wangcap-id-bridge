@@ -88,6 +88,15 @@ jobs:
       - name: Run Benchmarks with Node.js 24
         run: |
           bun run bench:node
+
+      - name: Upload build artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: wangcap-dist
+          path: |
+            dist
+            pkg
+            assets/wasm
         env:
           CI: true
 

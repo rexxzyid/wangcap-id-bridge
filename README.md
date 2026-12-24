@@ -12,6 +12,7 @@ High-performance WhatsApp utilities powered by Rust and WebAssembly.
 | Audio (waveform, duration)     | ✅     |
 | Image (thumbnails, conversion) | ✅     |
 | Sticker Metadata               | ✅     |
+| Voice & Video Calls (VoIP)     | ✅     |
 
 ## Baileys Integration
 
