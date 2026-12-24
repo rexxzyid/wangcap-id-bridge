@@ -111,10 +111,13 @@ class LibsignalStore implements SignalStorage {
  * the same.
  */
 class SnapshotCipher {
-  constructor(
-    private snapshot: SignalSnapshot,
-    private peer: ProtocolAddress,
-  ) {}
+  private snapshot: SignalSnapshot;
+  private peer: ProtocolAddress;
+
+  constructor(snapshot: SignalSnapshot, peer: ProtocolAddress) {
+    this.snapshot = snapshot;
+    this.peer = peer;
+  }
 
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   private apply(changes: any) {
